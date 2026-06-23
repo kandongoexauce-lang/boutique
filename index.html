@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>THE JET TAMBU | Luxury Handcrafted Leather</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#360f00",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#30312e",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#5d4200",
+                    "tertiary-fixed-dim": "#f7bd48",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-secondary-container": "#773310",
+                    "on-primary-container": "#858383",
+                    "surface-variant": "#e4e2dd",
+                    "surface-bright": "#fbf9f4",
+                    "background": "#fbf9f4",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#474746",
+                    "error": "#ba1a1a",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface-container-highest": "#e4e2dd",
+                    "tertiary-container": "#271900",
+                    "surface": "#fbf9f4",
+                    "tertiary-fixed": "#ffdea6",
+                    "on-secondary-fixed-variant": "#76320f",
+                    "secondary-fixed": "#ffdbcd",
+                    "error-container": "#ffdad6",
+                    "outline": "#747878",
+                    "secondary": "#944925",
+                    "surface-dim": "#dbdad5",
+                    "on-tertiary-container": "#ab7c00",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#fe9e72",
+                    "on-surface": "#1b1c19",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "primary-fixed": "#e5e2e1",
+                    "on-background": "#1b1c19",
+                    "primary-container": "#1c1b1b",
+                    "inverse-primary": "#c8c6c5",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container": "#f0eee9",
+                    "on-secondary": "#ffffff",
+                    "primary": "#000000",
+                    "on-tertiary-fixed": "#271900",
+                    "surface-container-low": "#f5f3ee",
+                    "tertiary": "#000000",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-container-high": "#eae8e3",
+                    "secondary-fixed-dim": "#ffb596"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Montserrat"],
+                    "label-md": ["Montserrat"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .luxury-shadow {
+            box-shadow: 0 10px 30px -10px rgba(160, 82, 45, 0.08);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(27, 28, 25, 0.2), rgba(27, 28, 25, 0.8));
+        }
+        .hover-reveal img {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .hover-reveal:hover img {
+            transform: scale(1.05);
+        }
+        .scroll-indicator::after {
+            content: '';
+            position: absolute;
+            width: 1px;
+            height: 60px;
+            background: currentColor;
+            bottom: -70px;
+            left: 50%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar Navigation Shell -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-background dark:bg-surface-container-lowest transition-all duration-500 ease-in-out border-none">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit w-full max-w-container-max mx-auto">
+<div class="hidden md:flex items-center gap-8 font-label-md text-label-md uppercase tracking-widest text-on-surface-variant dark:text-outline">
+<a class="text-primary dark:text-on-background border-b border-primary dark:border-on-background pb-1" href="#">Collections</a>
+<a class="hover:text-primary dark:hover:text-on-background transition-colors" href="#">Craftsmanship</a>
+<a class="hover:text-primary dark:hover:text-on-background transition-colors" href="#">Our Story</a>
+</div>
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-on-background tracking-tighter" href="#">THE JET TAMBU</a>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-4 font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Size Guide</a>
+<a class="hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4 text-primary">
+<button class="hover:opacity-70 transition-opacity"><span class="material-symbols-outlined" data-icon="person">person</span></button>
+<button class="hover:opacity-70 transition-opacity"><span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span></button>
+<button class="md:hidden"><span class="material-symbols-outlined" data-icon="menu">menu</span></button>
+</div>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 hero-gradient z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A high-end cinematic product shot of hand-finished mahogany leather shoes resting on an artisanal wooden bench in a Kinshasa workshop. The lighting is soft and directional, highlighting the rich grain of the leather and the meticulous stitching. The background is a soft-focus interior with warm neutral tones of ivory and burnt sienna, creating a luxurious and timeless atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBebkvN-LX3Yfk_svGGW-7qqB1TC07szrGGSz_5I8kdi9iGxp1kz9LE50oqyt3I8gJyUt-DFleed1bo8JAbndmdmbEbm6ySFxygWpw9yjmc6eMuHviaV3UJVswALt9zZSkfVC-3ADJBwy8Gi4CTOJBWK-a75RuWAMvLVTI_D3hF1FKfTi-8FCdpDqmYTpUaEb6e1wdNv4WKa9tI_BwEctFKMmzrSjv9X3sg3rgAbzCXrayEeQGnCUqKtfH1mzSdyAsRFMrILhivCMuU"/>
+</div>
+<div class="relative z-20 text-center px-margin-mobile">
+<div class="mb-8 flex justify-center">
+<img alt="THE JET TAMBU Logo" class="h-24 md:h-32 invert brightness-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5lu_kUCtF3cah3J4oSPMW_aZgsN4W_4sDlgr76vDMD5JSJ9iOiUyMJFau_tUc7bLhg4b4AgS4sOixliRDgUnDDnSmCErgutCM_SzQXZeUmccmMKFeClMOh2NYhkI3de-ylg_dbsg5y-LPqgFf8ZZSgEhm1ZcMU-MP96VnawPcCo8CZ5R4Odi1YbC2Rv7M2m9Bh0dWHNOhAB8Znoh0GCg-ro6cmsh6N7zLz8LY2fwrFIsh9k8mSYpqmdwCVYF0RjwecMkH4ZJ8UFLa"/>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-surface-container-lowest mb-6 max-w-4xl mx-auto leading-tight">L'Excellence de l'Artisanat Congolais</h1>
+<p class="font-body-lg text-body-lg text-surface-container-high mb-12 max-w-2xl mx-auto opacity-90 uppercase tracking-[0.2em] font-light">Handcrafted Luxury from the Heart of Africa</p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="bg-primary text-on-primary px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-secondary-container hover:text-on-secondary-container transition-all duration-300 w-full md:w-auto">
+                        Découvrir la Collection
+                    </button>
+<button class="border border-surface-container-lowest text-surface-container-lowest px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-surface-container-lowest hover:text-primary transition-all duration-300 w-full md:w-auto">
+                        Sur Mesure
+                    </button>
+</div>
+</div>
+<div class="absolute bottom-20 left-1/2 -translate-x-1/2 text-surface-container-lowest opacity-50 scroll-indicator">
+<span class="material-symbols-outlined text-4xl animate-bounce">expand_more</span>
+</div>
+</section>
+<!-- Featured Collections Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-background">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-xl">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.3em] mb-4 block">Saison Actuelle</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Les Collections Emblématiques</h2>
+</div>
+<a class="font-label-md text-label-md uppercase tracking-widest border-b border-primary pb-2 hover:text-secondary hover:border-secondary transition-all" href="#">Voir toutes les pièces</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Mocassins -->
+<div class="group hover-reveal relative overflow-hidden flex flex-col luxury-shadow">
+<div class="aspect-[4/5] overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A pair of deep ebony leather loafers with gold-toned buckle details, displayed on a minimalist ivory stone pedestal. The lighting is sophisticated, casting soft shadows that emphasize the sleek silhouette and the artisanal craftsmanship. The color palette features rich blacks, creamy whites, and golden accents, reflecting the brand's modern luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSrNm086oPs7ju3bpzbPwQIUWMdbo_vhaEI64A7G-lH0DYrp6iiTSlDTLmYvkroOnYxDcBi4eNEn5DLGJVm5_jhT6Glr9EfsVMR0ZiqOKjNItKksY_PObcy_42TSst1zOjb0w-8FGCou8jTD7LYXLlOa4RnB-NJhDsy1ApwfBPubIMphGbJ-PEYToHCGAUfM-xZynz1u_sdE8qjScg2ZkdOXwXwxoA9UQtuM5AT7o389sgk-0LObsDey5_4WCDJMGB4rTsrqPVeOAi"/>
+</div>
+<div class="flex flex-col items-center">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Mocassins</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4">L'Élégance Quotidienne</p>
+<button class="font-label-md text-label-md uppercase tracking-widest text-primary border border-primary px-8 py-3 group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">Acheter</button>
+</div>
+</div>
+<!-- Bottines -->
+<div class="group hover-reveal relative overflow-hidden flex flex-col luxury-shadow mt-12">
+<div class="aspect-[4/5] overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="Exquisite burnt sienna leather chelsea boots with a subtle sheen, photographed against a backdrop of raw, textured Congolese timber. The lighting is warm and golden, emphasizing the rich color and the premium quality of the leather. The composition is artistic and minimalist, evoking a sense of heritage and timeless Congolese craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAobq0lt1dfON_fXipHTLZQk5-9UixV324Yjr1ALXDwYAC6V8yawbhXMb3iEi4ktJNW4VhDa-oIo-WiTAhyPd6LZ0mJ4ONLC3z7rr_zRTSAI9Mg95t5WoClGEFMPMmxEABa5llHuYd0KJ8U9iywy92IM_WtInbf5P-2fT1RQipjPRsfdCZ6vhGsf43980e8kLzII_ZX9glXNZh1sN_nG-3TwQ2ns425j7CCIeC2eLsNpm7fa5dr_gtVxO4Uw0TZxyScwlc8rOaxCbA8"/>
+</div>
+<div class="flex flex-col items-center">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Bottines</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4">La Force du Caractère</p>
+<button class="font-label-md text-label-md uppercase tracking-widest text-primary border border-primary px-8 py-3 group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">Acheter</button>
+</div>
+</div>
+<!-- Sandales de Luxe -->
+<div class="group hover-reveal relative overflow-hidden flex flex-col luxury-shadow">
+<div class="aspect-[4/5] overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="Luxury leather sandals featuring intricate woven patterns and burnished gold hardware, set against a high-contrast background of ivory linen and dark ebony wood. The light-mode aesthetic is bright and clean, with professional studio lighting that captures the fine details of the leatherwork and the prestigious brand identity of THE JET TAMBU." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Eiy6CLF2l_rlK48CNXJfdqvwyl0xBpOUJzFp6xakGHO7Ae1kZ5T9-OrhAAsz3ETYe7Y2Bs353WCGKn1GDJsd8tfx4BLG10Q6Ql5b-IEB6IQV5S_mGZHCvYUKfnP1Ty5jETjf6BvdWXvAwGRxliRCMMzIYnz6aYbGHaHjO_2jtUxHq7Tn03Tgrgr3UULqb4B6pG_czZITHSO1T9sBb3ZX6NXaXH9ZtYN2ZPp2AqKGDR6NdsvrwVzhuyEXTwkmLby0wguV-PJdm77A"/>
+</div>
+<div class="flex flex-col items-center">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Sandales de Luxe</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4">L'Esprit Estival</p>
+<button class="font-label-md text-label-md uppercase tracking-widest text-primary border border-primary px-8 py-3 group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">Acheter</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Craftsmanship Story Section -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="order-2 lg:order-1">
+<div class="relative group">
+<img class="w-full aspect-square object-cover luxury-shadow grayscale hover:grayscale-0 transition-all duration-1000" data-alt="An intimate close-up shot of an artisan's hands meticulously hand-stitching a piece of fine Congolese leather in a sunlit workshop in Kinshasa. The hands are weathered and steady, showing years of expertise. Soft dust motes dance in the warm light, and the overall mood is one of profound respect for heritage, craftsmanship, and the slow art of handmade luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMTSDkVza3UbRPvGF4TUnwFL_F-UzdHprQsaf9xBZFoivSc90wbqDN2Rvizhx0dejT5FuEDcNYkxNsP7qg_aVFhjXazr9Ve5H2LKoaxFur5_LkB4KWe4epQwnui0VtwPAtF6IlCviRrpy7DxDyOOn-oZIbzFQyLD718lGWB_T7bJtRCaN5JX2PS6O3j61BQ8zsIsPA4LqLjOF7Pj4-F5kT0LmD9JiIRV3oLRLLp0KB34BiR9G0lk-L2oO8MR9Z-jo-rrgnE5C-1erC"/>
+<div class="absolute -bottom-10 -right-10 bg-secondary-container p-12 hidden md:block">
+<span class="font-display-lg text-display-lg text-on-secondary-container">1988</span>
+<p class="font-label-md text-label-md uppercase tracking-widest text-on-secondary-container mt-2">Maîtrise Transmise</p>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.4em] mb-6 block">Notre Histoire</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8">L'Âme du Cuir, <br/>L'Esprit de Kinshasa</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                        Chaque paire de chaussures THE JET TAMBU raconte une histoire d'excellence et de patience. Fabriquées à la main dans notre atelier historique de Kinshasa, nos créations fusionnent le cuir le plus fin de la RDC avec un design contemporain d'envergure mondiale.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 italic border-l-4 border-secondary-container pl-6">
+                        "Nous ne créons pas seulement des chaussures ; nous sculptons le patrimoine congolais pour le porter aux pieds du monde."
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<span class="font-display-lg text-headline-lg text-secondary block mb-2">100%</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">Fait Main</span>
+</div>
+<div>
+<span class="font-display-lg text-headline-lg text-secondary block mb-2">DRC</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">Origine Certifiée</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust & Payment Section -->
+<section class="py-24 bg-surface-container-highest border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-wrap justify-center items-center gap-12 md:gap-24 grayscale opacity-60">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-tighter font-bold">Qualité Garantie</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl">local_shipping</span>
+<span class="font-label-md text-label-md uppercase tracking-tighter font-bold">Livraison Mondiale</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl">security</span>
+<span class="font-label-md text-label-md uppercase tracking-tighter font-bold">Paiement Sécurisé</span>
+</div>
+<div class="flex items-center gap-8">
+<img class="h-8" data-alt="A minimalist icon set of local Congolese mobile money providers and international payment cards like Visa and Mastercard, rendered in a sophisticated gold and ebony color scheme to match the brand's luxury identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDppB5G5F9AEYc7cTOoLo6DvxBn44lRd6CZGhMCILNlvtF-UkZxuJe8hojXrY5dgJpSPZv-BRhLuSkXcwTSXXIj88XkBRTa0wyBwx-Pjp5hqXWE0BBCoYUC7ZP7qwbKdGi4ldTFubWgpkakAtxEYRzOAy_7vw8BYJre8Fj1ciQYrT_6s-ne2WIbtDtOE5JCISZKNrrsmknxmomeNvYBs42X7ost1E4CbqLn7yUItiPoMeI3Yc3icOSY9HjWFz8t0Uz7nnETtvNyr2u5"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB: WhatsApp Contact -->
+<a class="fixed bottom-10 right-10 z-50 bg-secondary text-on-secondary w-16 h-16 rounded-full flex items-center justify-center luxury-shadow hover:scale-110 transition-transform duration-300" href="#">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M12.012 2c-5.508 0-9.987 4.479-9.987 9.988 0 1.757.455 3.41 1.25 4.851L2 22l5.311-1.393c1.4.757 3.012 1.189 4.701 1.189 5.508 0 9.987-4.479 9.987-9.988 0-5.509-4.479-9.988-9.987-9.988zm4.847 14.157c-.201.564-1.161 1.077-1.597 1.135-.436.057-.872.079-2.525-.583-2.146-.861-3.528-3.04-3.636-3.186-.109-.146-.884-1.173-.884-2.235 0-1.062.553-1.583.749-1.802.196-.22.427-.274.568-.274s.283.003.407.01c.135.006.316-.051.493.375.181.436.621 1.513.675 1.622.054.11.09.237.016.384s-.11.237-.221.365c-.111.127-.231.283-.329.38-.11.11-.225.23-.097.45.127.22.568.936 1.218 1.514.839.746 1.549.977 1.77.108.221-.11.451-.237.587-.333s.221-.081.385-.022c.164.059 1.042.492 1.222.582.181.089.301.134.346.21.045.076.045.441-.156 1.005z"></path>
+</svg>
+</a>
+<!-- Footer Navigation Shell -->
+<footer class="bg-surface-container-high dark:bg-surface-container-highest w-full px-margin-mobile md:px-margin-desktop py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-2">
+<h4 class="font-display-lg text-headline-md text-primary mb-6">THE JET TAMBU</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-8">L'excellence du cuir fait main à Kinshasa, pour une clientèle qui exige le meilleur de l'artisanat africain.</p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div>
+<h5 class="font-label-md text-label-md uppercase tracking-widest text-primary mb-6">Informations</h5>
+<ul class="flex flex-col gap-4 font-body-md text-body-md text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Wholesale</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-label-md uppercase tracking-widest text-primary mb-6">Newsletter</h5>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Inscrivez-vous pour recevoir nos nouvelles collections et invitations exclusives.</p>
+<form class="flex flex-col gap-4">
+<input class="bg-transparent border-0 border-b border-primary py-3 font-label-sm text-label-sm focus:ring-0 focus:border-secondary transition-colors" placeholder="VOTRE EMAIL" type="email"/>
+<button class="bg-primary text-on-primary py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-secondary-container hover:text-on-secondary-container transition-all">S'inscrire</button>
+</form>
+</div>
+<div class="col-span-full mt-16 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 THE JET TAMBU. Handcrafted in DRC.</p>
+<div class="flex gap-8">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Kinshasa</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Paris</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">New York</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple header background change on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('luxury-shadow', 'py-unit');
+                nav.classList.remove('py-unit');
+                nav.style.backgroundColor = 'rgba(251, 249, 244, 0.95)';
+                nav.style.backdropFilter = 'blur(10px)';
+            } else {
+                nav.classList.remove('luxury-shadow');
+                nav.style.backgroundColor = 'transparent';
+                nav.style.backdropFilter = 'none';
+            }
+        });
+
+        // Interactive hover effects for product cards
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-10px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+            card.style.transition = 'transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)';
+        });
+    </script>
+</body></html>
